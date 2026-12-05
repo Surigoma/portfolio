@@ -2,6 +2,14 @@
 
 Release Please maintains new entries from Conventional Commits.
 
+## [0.5.0](https://github.com/Surigoma/portfolio/compare/v0.4.2...v0.5.0) (2026-12-05)
+
+
+### Features
+
+* **works:** CertPouchとSwitchBotExporterを制作物に追加 ([452b33b](https://github.com/Surigoma/portfolio/commit/452b33bb33bd9acbcddd5dea5adf48bab0e2c6fd))
+* **works:** CertPouchとSwitchBotExporterを制作物に追加 ([af84e85](https://github.com/Surigoma/portfolio/commit/af84e85abd9c4e8bb3e4d31534de78545c9ac9bc))
+
 ## [0.4.2](https://github.com/Surigoma/portfolio/compare/v0.4.1...v0.4.2) (2026-11-03)
 
 
