@@ -58,7 +58,7 @@ To improve reliability, I added tests for the Go backend modules and HTTP API as
 
 ## Operational Status
 
-DMXBOX is scheduled for use at an event in September 2026. During preliminary testing, the system operated successfully and was able to integrate with other systems.
+The September 2026 event for which DMXBOX was prepared concluded successfully. Before the event, testing confirmed that DMXBOX worked and could integrate with the other systems.
 
 ## Future Improvements
 
