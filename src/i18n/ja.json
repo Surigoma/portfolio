@@ -27,8 +27,8 @@
         "works": "制作物"
     },
     "messages": {
-        "creating_now": "この内容は現在作成中です。しばらくお待ちください...",
-        "adding_now": "この内容は現在追加中です。しばらくお待ちください..."
+        "creating_now": "ただいま作成中です。しばらくお待ちください。",
+        "adding_now": "ただいま追加作業中です。しばらくお待ちください。"
     },
     "components": {
         "profile": {
@@ -39,9 +39,9 @@
             }
         },
         "sns": {
-            "x": "@{{name}} を フォロー",
+            "x": "@{{name}} をフォロー",
             "github": "GitHub",
-            "linkedin": "LinkedIn で フォロー"
+            "linkedin": "LinkedInでフォロー"
         },
         "updated": {
             "title": "更新情報",
@@ -51,7 +51,7 @@
     },
     "profile": {},
     "works": {
-        "introduction": "仕事や個人開発で制作した、ソフトウェアとハードウェアの一部を紹介します。",
+        "introduction": "仕事や個人で手がけたソフトウェアとハードウェアの一部を紹介します。",
         "featured": "代表作",
         "details": "詳しく見る",
         "article": "記事",

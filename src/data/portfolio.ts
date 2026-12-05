@@ -34,27 +34,27 @@ export type SkillData = {
 export const skills: SkillData[] = [
   {
     id: "React", title: { ja: "React", en: "React" },
-    description: { ja: ["仕事で触り始めて、このページを作る際に採用するほど気に入っています。", "単方向参照で構成が複雑になりにくい点が好みです。"], en: ["I started using React at work and liked it enough to use it for this site.", "I like how its one-way data flow helps keep the structure clear."] },
+    description: { ja: ["仕事で使い始め、気に入ってこのサイトにも採用しました。", "データが一方向に流れ、構成が複雑になりにくいところが気に入っています。"], en: ["I started using React at work and liked it enough to use it for this site.", "I like how its one-way data flow helps keep the structure clear."] },
     level: { type: "hobby_with_work", maybe: true, beforeYear: 2022, prefix: "years" }, tags: ["frontend"],
   },
   {
     id: "Vue", title: { ja: "Vue", en: "Vue" },
-    description: { ja: ["手軽で書きやすい一方、利用したライブラリにはメンテナンス面の課題も感じました。"], en: ["Vue was easy to write, although some of the libraries I used had maintenance issues."] },
+    description: { ja: ["手軽に使えてコードも書きやすいと感じました。使用したライブラリには、メンテナンス面で課題も感じました。"], en: ["Vue was easy to write, although some of the libraries I used had maintenance issues."] },
     level: { type: "studies_only", length: 2, prefix: "months" }, tags: ["frontend"],
   },
   {
     id: "Python", title: { ja: "Python", en: "Python" },
-    description: { ja: ["2012年頃から継続的に触っています。", "仕事で使い始めてから、メイン言語になりつつあります。"], en: ["I have used Python regularly since around 2012.", "After using it at work, it has gradually become my main language."] },
+    description: { ja: ["2012年頃から使い続けています。", "仕事で使い始めてから、メイン言語になりつつあります。"], en: ["I have used Python regularly since around 2012.", "After using it at work, it has gradually become my main language."] },
     level: { type: "hobby_with_work", beforeYear: 2017, prefix: "years" }, tags: ["frontend", "backend", "server", "cli_software"],
   },
   {
     id: "Linux", title: { ja: "Linux", en: "Linux" },
-    description: { ja: ["自宅サーバーを始めた頃からUbuntuを使っています。", "仕事ではカーネル空間とユーザーランドの両方を扱いました。"], en: ["I have used Ubuntu since building my first home server.", "At work, I have worked in both kernel space and userland."] },
+    description: { ja: ["自宅にサーバーを立てた頃からUbuntuを使っています。", "仕事ではカーネル空間とユーザーランドの両方を扱いました。"], en: ["I have used Ubuntu since building my first home server.", "At work, I have worked in both kernel space and userland."] },
     level: { type: "hobby_with_work", beforeYear: 2015, prefix: "years" }, tags: ["server", "cli_software"],
   },
   {
     id: "C", title: { ja: "C", en: "C" },
-    description: { ja: ["Linux系の開発で利用し、数年間にわたり仕事で継続的に使用しました。"], en: ["I used C for Linux development and worked with it professionally for several years."] },
+    description: { ja: ["仕事で数年間、Linux向けの開発に使いました。"], en: ["I used C for Linux development and worked with it professionally for several years."] },
     level: { type: "works_only", beforeYear: 2015, prefix: "years" }, tags: ["backend", "cli_software", "language"],
   },
   {
@@ -89,27 +89,27 @@ export const skills: SkillData[] = [
   },
   {
     id: "CI/CD", title: { ja: "CI/CD", en: "CI/CD" },
-    description: { ja: ["GitHub ActionsやWebhookを用いた、自動ビルド・デプロイ環境を構築しています。"], en: ["I build automated build and deployment workflows using GitHub Actions and webhooks."] },
+    description: { ja: ["GitHub ActionsやWebhookを使って、ビルドとデプロイを自動化しています。"], en: ["I build automated build and deployment workflows using GitHub Actions and webhooks."] },
     level: { type: "hobby_with_work" }, tags: ["devops", "server"],
   },
   {
     id: "AWS", title: { ja: "AWS", en: "AWS" },
-    description: { ja: ["仕事でAWSを利用したクラウド環境の開発・運用経験があります。"], en: ["I have professional experience developing and operating cloud environments on AWS."] },
+    description: { ja: ["仕事でAWSのクラウド環境を開発・運用した経験があります。"], en: ["I have professional experience developing and operating cloud environments on AWS."] },
     level: { type: "works_only" }, tags: ["cloud", "server", "devops"],
   },
   {
     id: "Kubernetes", title: { ja: "Kubernetes", en: "Kubernetes" },
-    description: { ja: ["仕事でKubernetesを利用したコンテナ環境の開発・運用経験があります。"], en: ["I have professional experience developing and operating container environments with Kubernetes."] },
+    description: { ja: ["仕事でKubernetesを使ったコンテナ環境を開発・運用した経験があります。"], en: ["I have professional experience developing and operating container environments with Kubernetes."] },
     level: { type: "works_only" }, tags: ["server", "devops"],
   },
   {
     id: "AI-assisted_development", title: { ja: "AI支援開発", en: "AI-assisted Development" },
-    description: { ja: ["生成AIを要件整理、設計、実装、レビュー、ドキュメント作成に活用しています。", "提案をそのまま採用せず、既存コードとの整合性や実行結果を検証しながら開発を効率化しています。"], en: ["I use generative AI for requirements analysis, design, implementation, review, and documentation.", "Rather than accepting suggestions as-is, I verify them against the existing code and execution results to improve development efficiency."] },
+    description: { ja: ["生成AIを要件整理、設計、実装、レビュー、ドキュメント作成に活用しています。", "AIの提案は、既存コードとの整合性や実行結果を確認してから採用し、開発を効率化しています。"], en: ["I use generative AI for requirements analysis, design, implementation, review, and documentation.", "Rather than accepting suggestions as-is, I verify them against the existing code and execution results to improve development efficiency."] },
     level: { type: "hobby_with_work" }, tags: ["tools"],
   },
   {
     id: "unreal_engine", title: { ja: "Unreal Engine", en: "Unreal Engine" },
-    description: { ja: ["イベント会場の舞台、照明、映像を事前検証するリアルタイムシミュレーション環境を構築しました。", "Blueprint、Art-Net / DMX、NDIを組み合わせ、3イベントで運用しています。"], en: ["I built a real-time simulation environment for previsualizing event stages, lighting, and video.", "It combines Blueprint, Art-Net / DMX, and NDI and has been used for three events."] },
+    description: { ja: ["イベント会場の舞台、照明、映像を設営前に確認するため、リアルタイムで動くシミュレーション環境を作りました。", "Blueprint、Art-Net / DMX、NDIを組み合わせ、これまでに3つのイベントで使いました。"], en: ["I built a real-time simulation environment for previsualizing event stages, lighting, and video.", "It combines Blueprint, Art-Net / DMX, and NDI and has been used for three events."] },
     level: { type: "hobby_with_work" }, tags: ["gui_software", "tools"],
   },
   {
@@ -122,12 +122,14 @@ export const skills: SkillData[] = [
 export type WorkData = { id: string; title: LocalizedText; description?: LocalizedText; skills: SkillId[]; tags?: string[]; href?: string; featured?: boolean };
 export const works: WorkData[] = [
   { id: "DMXBOX", title: { ja: "DMXBOX", en: "DMXBOX" }, description: { ja: "raspi-DMXBoxの後継として、安定した運用を重視して開発した照明制御システムです。", en: "A lighting-control system developed as the successor to raspi-DMXBox, with an emphasis on reliable operation." }, skills: ["Go", "React", "TypeScript"], tags: ["Go", "React", "TypeScript", "Linux", "Hardware"], href: "https://github.com/Surigoma/DMXBOX", featured: true },
-  { id: "sujicraft", title: { ja: "Sujicraft（スジクラフト）", en: "Sujicraft" }, description: { ja: "設計・実装・レビューの判断基準を言語化し、複数のAIコーディングエージェントで共有する個人用スキル集です。", en: "A personal skill collection that makes engineering decision criteria explicit and shares them across AI coding agents." }, skills: ["AI-assisted_development"], tags: ["AI-assisted Development", "Agent Skills", "Codex", "Claude Code", "Grok Build"], href: "https://github.com/Surigoma/sujicraft" },
+  { id: "sujicraft", title: { ja: "Sujicraft（スジクラフト）", en: "Sujicraft" }, description: { ja: "設計・実装・レビューの判断基準をまとめた、複数のAIコーディングエージェントで使える個人用スキル集です。", en: "A personal skill collection that makes engineering decision criteria explicit and shares them across AI coding agents." }, skills: ["AI-assisted_development"], tags: ["AI-assisted Development", "Agent Skills", "Codex", "Claude Code", "Grok Build"], href: "https://github.com/Surigoma/sujicraft" },
   { id: "portfolio", title: { ja: "ポートフォリオサイト", en: "Portfolio" }, description: { ja: "スキルや制作物を分かりやすく紹介するために制作した、多言語対応のポートフォリオサイトです。", en: "This bilingual portfolio site presents my skills and projects in a clear, responsive interface." }, skills: ["React", "TypeScript", "CI/CD", "AI-assisted_development"], tags: ["React", "TypeScript", "MUI"], href: "https://github.com/Surigoma/portfolio" },
   { id: "stage-visualization", title: { ja: "イベント向け舞台設計・事前検証システム", en: "Event Stage Design and Previsualization System" }, description: { ja: "舞台・照明・映像を設営前に検証し、現場作業を従来の約3分の1に短縮した3Dシミュレーション環境です。", en: "A 3D simulation environment for validating stage, lighting, and video plans before setup, reducing on-site work to roughly one-third." }, skills: ["unreal_engine", "Blender"], tags: ["Unreal Engine", "Blueprint", "Blender", "Art-Net / DMX", "NDI"] },
-  { id: "IRIG2JJY-M5", title: { ja: "IRIG2JJY-M5", en: "IRIG2JJY-M5" }, description: { ja: "IRIG時刻信号を標準電波JJYのタイムコード信号へ変換する、小型のハードウェアです。", en: "A compact hardware project that converts an IRIG time signal into a standard JJY time-code signal." }, skills: ["C++", "circuit_development", "embedded"], tags: ["C++", "ESP32", "Hardware"], href: "https://github.com/Surigoma/IRIG2JJY-M5" },
-  { id: "webhook-updater", title: { ja: "webhook-updater", en: "webhook-updater" }, description: { ja: "GitHubのWebhookを受信し、Gitリポジトリやリリース成果物をサーバーへ反映する自動更新サービスです。", en: "An automatic update service that receives GitHub webhooks and deploys Git repositories or release assets to a server." }, skills: ["Python", "Linux", "CI/CD"], tags: ["Python", "FastAPI", "GitHub Webhooks", "CI/CD", "Linux"], href: "https://github.com/Surigoma/webhook-updater" },
+  { id: "IRIG2JJY-M5", title: { ja: "IRIG2JJY-M5", en: "IRIG2JJY-M5" }, description: { ja: "IRIG時刻信号を標準電波JJYのタイムコード信号に変換する小型のハードウェアです。", en: "A compact hardware project that converts an IRIG time signal into a standard JJY time-code signal." }, skills: ["C++", "circuit_development", "embedded"], tags: ["C++", "ESP32", "Hardware"], href: "https://github.com/Surigoma/IRIG2JJY-M5" },
+  { id: "webhook-updater", title: { ja: "webhook-updater", en: "webhook-updater" }, description: { ja: "GitHubのWebhookを受けて、サーバー上のGitリポジトリを更新したり、リリース成果物を配置したりするサービスです。", en: "An automatic update service that receives GitHub webhooks and deploys Git repositories or release assets to a server." }, skills: ["Python", "Linux", "CI/CD"], tags: ["Python", "FastAPI", "GitHub Webhooks", "CI/CD", "Linux"], href: "https://github.com/Surigoma/webhook-updater" },
   { id: "raspi-dmxbox", title: { ja: "raspi-DMXBox", en: "raspi-DMXBox" }, description: { ja: "Raspberry PiとPythonで構築した、イベント向け照明・音響制御システムです。", en: "An event lighting and audio control system built with Raspberry Pi and Python." }, skills: ["Python", "Linux"], tags: ["Python", "Raspberry Pi", "FastAPI", "DMX", "OSC"], href: "https://github.com/Surigoma/raspi-DMXBox" },
+  { id: "SwitchBotExporter", title: { ja: "SwitchBotExporter", en: "SwitchBotExporter" }, description: { ja: "SwitchBot機器の温度や湿度などをBluetoothで受信し、Prometheusに公開するLinux向けツールです。", en: "A Linux exporter that collects temperature, humidity, and other readings from SwitchBot devices over Bluetooth and exposes them to Prometheus." }, skills: ["Go", "Linux"], tags: ["Go", "BlueZ", "Prometheus", "Raspberry Pi"], href: "https://github.com/Surigoma/SwitchBotExporter" },
+  { id: "CertPouch", title: { ja: "CertPouch", en: "CertPouch" }, description: { ja: "プライベートネットワークのDNSを管理し、TLS証明書の発行・更新・配布を行うセルフホスト型のツールです。", en: "A self-hosted tool for managing private DNS and issuing, renewing, and distributing TLS certificates." }, skills: ["Go", "Linux"], tags: ["Go", "DNS", "PKI", "systemd"], href: "https://github.com/Surigoma/CertPouch" },
   { id: "ledDisplay", title: { ja: "ledDisplay", en: "ledDisplay" }, skills: ["Python"], href: "https://github.com/Surigoma/ledDisplay" },
   { id: "work_linux_enbedded", title: { ja: "組み込みLinux開発", en: "Embedded Linux Development" }, skills: ["Linux", "C", "C++", "embedded"] },
   { id: "hobby_linux", title: { ja: "自宅サーバー構築", en: "Building a home server" }, skills: ["Linux"] },
